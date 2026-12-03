@@ -1,0 +1,15 @@
+receptor = receptor_chainA.pdbqt
+ligand = E20_crystal_chainA.pdbqt
+
+center_x = -14.108
+center_y = -43.833
+center_z = 27.670
+
+size_x = 26
+size_y = 26
+size_z = 26
+
+exhaustiveness = 32
+num_modes = 20
+energy_range = 4
+seed = 2028
